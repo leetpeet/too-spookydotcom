@@ -17,6 +17,8 @@ highlighter: rouge
 header_pages:
   - index.md
   - bbs/bbs.md
+  - postboard.md
+  - services.md
 
 # set the size of the text to 'large' or 'small', default is small
 font-size: large

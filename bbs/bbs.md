@@ -8,6 +8,14 @@ title: "too-spooky bbs"
 
 # too-spooky community bbs access
 
+use the web client to connect or your preferred bbs client
+
+on macOS i'd recommend [MuffinTerm](https://muffinterm.app/)
+
+windows and linux users [SyncTERM](https://syncterm.bbsdev.net/) is pretty good
+
+connect via telnet on port 8888, via ssh on 8889
+
 <div id="fTelnetContainer" class="fTelnetContainer"></div>
 <script>document.write('<script src="//embed-v2.ftelnet.ca/js/ftelnet-loader.norip.xfer.js?v=' + (new Date()).getTime() + '"><\/script>');</script>
 <script>
