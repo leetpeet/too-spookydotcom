@@ -1,0 +1,12 @@
+---
+layout: default
+---
+
+{%- if page.detail_image -%}<img class="detail_header" src="{{ page.detail_image }}">{%- endif -%}
+{% if page.loadcustomjs %}
+        <script type='text/javascript' src='https://cdn.jsdelivr.net/pako/1.0.3/pako.min.js'></script>
+    <script type='text/javascript' src='vtxdata.js'></script>
+    <script type='text/javascript' src='vtxclient.min.js'></script>
+{% endif%}
+
+{{ content }}

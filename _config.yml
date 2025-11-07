@@ -1,0 +1,22 @@
+title: "too-spooky"
+tagline: "what a spooky server!"
+description: "community server"
+baseurl: ""
+url: "https://too-spooky.com"
+
+plugins:
+  - jemoji
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+sass:
+  style: compressed
+
+highlighter: rouge
+
+header_pages:
+  - index.md
+  - bbs/bbs.md
+
+# set the size of the text to 'large' or 'small', default is small
+font-size: large
